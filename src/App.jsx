@@ -8,7 +8,7 @@ import { addToCart, updateQuantity, removeFromCart, clearCart } from './features
 import { selectCartItems, selectCartItemCount, selectCartTotals } from './features/cart/cartSelectors';
 import { login, logout } from './features/auth/authSlice';
 import { placeOrder } from './features/orders/ordersSlice';
-import ProtectedRoute from './components/ProtectedRoute';
+import ProtectedRoute from './components/protectedRoute';
 
 /* --- Navbar --- */
 function Navbar() {
